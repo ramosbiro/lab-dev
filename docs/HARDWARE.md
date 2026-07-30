@@ -64,8 +64,8 @@ Configured for **High-Density Observability**, allowing simultaneous tracking of
 ## ⌨️ Peripherals & External Storage
 
 ### Input Devices
-* **External Keyboard:** Redragon ASHE PRO K626P-KBS (Otemu Red Switches).
-* **Mouse:** Redragon Prediction Pro Wireless M901P-KS.
+* **External Keyboard:** ROG Falchion Ace 75 HE (Magnetic Switches).
+* **Mouse:** ROG Spatha X Gaming Mouse (ROG 19,000 dpi sensor, Exclusive Push-Fit Switch Sockets, wired / 2.4 GHz, magnetic charging, ROG Micro Switches, ROG Paracord and Aura Sync RGB).
 * **Controller:** Manba One V2 (Hall Effect Sticks/Triggers | 2" RGB Screen | 1800mAh).
 * **Audio:** ROG Cetra True Wireless.
 
