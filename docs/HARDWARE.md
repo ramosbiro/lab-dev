@@ -77,7 +77,8 @@ Configured for **High-Density Observability**, allowing simultaneous tracking of
 ### Docks & Expansion
 * **Dock 1:** MSL FORCE USB-C Hub (10G) + NVMe Enclosure (LAN, HDMI, DP, USB 3.1).
 * **Dock 2:** Knup KP-T107 (4x USB 3.0).
-* **External Drives:** 3x 1TB M.2 NVMe PCIe Gen4 x4 SSDs (in Realtek RTL9210B USB enclosures) + 2x 1TB SDXC Cards.
+* **NVMe Storage Pool:** 8x ADATA XPG GAMMIX S70 Blade 1TB (M.2 2280, PCIe Gen4 x4) + 1x Kingston FURY Renegade 2TB (M.2 2280, PCIe Gen4 x4), used through Realtek RTL9210B USB enclosures and the MSL FORCE NVMe dock.
+* **Memory Cards:** 2x 1TB SDXC.
 
 ---
 
