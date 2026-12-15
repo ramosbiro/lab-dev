@@ -4,8 +4,8 @@ This guide details the rapid deployment of my development environment. By levera
 
 ## 1. Core Operating System (Windows 11 Pro)
 
-1.  **System Update:** Run Windows Update to ensure the latest kernel and security patches (Build 26220+).
-2.  **Hardware Optimization:** Install **ASUS Armoury Crate** to manage the i9-13900H power profiles and ROG Flow Z13 thermal thresholds.
+1.  **System Update:** Run Windows Update to ensure the latest kernel and security patches (Build 26300+).
+2.  **Hardware Optimization:** Install **ASUS Armoury Crate** to manage the i9-12900H power profiles and ROG Flow Z13 thermal thresholds.
 3.  **WSL2 Installation:**
     ```powershell
     wsl --install

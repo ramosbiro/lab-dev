@@ -2,7 +2,7 @@
 # 🚀 GLOBAL NODE.JS PACKAGES (NPM/PNPM/YARN)
 # Infrastructure: Immutable Lab / WSL2 (Ubuntu 24.04 LTS)
 # Updated: 2026-02-23
-# Environment: ASUS ROG Flow Z13 (i9-13900H)
+# Environment: ASUS ROG Flow Z13 (i9-12900H)
 # =============================================================================
 
 # --- Package Managers ---

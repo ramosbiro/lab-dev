@@ -1,6 +1,6 @@
 # 🐧 WSL2 & Kernel Optimization
 
-This document details the specialized configuration and tuning applied to the **Windows Subsystem for Linux (WSL2)**. The goal is to maximize the performance of the **13th Gen Intel® Core™ i9-13900H** while maintaining a stable, secure, and high-throughput environment for **Immutable Infrastructure** workflows.
+This document details the specialized configuration and tuning applied to the **Windows Subsystem for Linux (WSL2)**. The goal is to maximize the performance of the **12th Gen Intel® Core™ i9-12900H** while maintaining a stable, secure, and high-throughput environment for **Immutable Infrastructure** workflows.
 
 ---
 
@@ -10,7 +10,7 @@ To prevent resource contention between the Windows host and the virtualized Linu
 
 ```ini
 [wsl2]
-# High-performance allocation for the i9-13900H (14 Cores / 20 Threads)
+# High-performance allocation for the i9-12900H (14 Cores / 20 Threads)
 processors=14
 memory=12GB
 swap=4GB

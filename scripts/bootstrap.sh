@@ -18,7 +18,7 @@ echo "🔗 Linking Core Dotfiles..."
 ln -sf "$HOME/lab-dev/dotfiles/shell/.zshrc" "$HOME/.zshrc"
 ln -sf "$HOME/lab-dev/dotfiles/git/.gitconfig" "$HOME/.gitconfig"
 
-# 3. Environment Validation (i9-13900H Optimization)
+# 3. Environment Validation (i9-12900H Optimization)
 # Verifica se as ferramentas essenciais do laboratório estão presentes
 echo "🔍 Validating Toolchain..."
 for tool in docker nix git php; do

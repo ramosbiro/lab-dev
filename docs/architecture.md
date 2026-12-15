@@ -14,7 +14,7 @@ Everything starts with declarative definitions.
 * **Dotfiles:** Managed user-space preferences (Zsh, Tmux, Neovim) synchronized across environments.
 
 ### 2. Runtime Layer (Execution Engine)
-Where the code actually runs, optimized for the **i9-13900H** hybrid architecture.
+Where the code actually runs, optimized for the **i9-12900H** hybrid architecture.
 * **WSL2 Subsystem:** Provides the Linux kernel bridge on Windows 11 Pro.
 * **Docker Engine:** Orchestrates the **VILT Stack** (Laravel, Vue.js, Inertia) in isolated containers.
 

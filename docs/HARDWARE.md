@@ -12,10 +12,10 @@ The system is centered around a high-performance hybrid workstation (GZ301ZE) op
 | Component | Detailed Specification |
 | :--- | :--- |
 | **Model** | ROG Flow Z13 (2022) GZ301ZE (Motherboard: ASUSTeK GZ301ZE) |
-| **CPU** | 13th Gen Intel® Core™ i9-13900H (Alder Lake - 10nm) |
+| **CPU** | 12th Gen Intel® Core™ i9-12900H (Alder Lake, Intel 7) |
 | **Cores/Threads** | 14 Cores (6 P-cores + 8 E-cores) | 20 Threads |
-| **Clock/Cache** | 2.6 GHz Base / Up to 5.4 GHz Turbo | 24M Cache |
-| **TDP** | 45W | Socket 1744 FCBGA |
+| **Clock/Cache** | P-core 2.5 GHz Base / Up to 5.0 GHz Turbo (E-core 1.8 / 3.8 GHz) | 24MB Intel® Smart Cache |
+| **TDP** | 45W Base / 115W Max Turbo | Socket 1744 FCBGA |
 | **Discrete GPU** | NVIDIA® GeForce RTX™ 3050 Ti Laptop (4GB GDDR6 128-bit) |
 | **GPU Boost** | ROG Boost: 1085MHz* at 40W (1035MHz + 50MHz OC) | 35W+5W Dynamic |
 | **Integrated GPU** | Intel® Iris® Xe Graphics (Alder Lake GT2) |
@@ -78,7 +78,7 @@ Configured for **High-Density Observability**, allowing simultaneous tracking of
 
 ## 💻 Operating Systems & Network
 
-* **Main Host:** Windows 11 Pro (25H2 | Build 26220.7752).
+* **Main Host:** Windows 11 Pro (26H2 | Build 26300.10075).
 * **Linux Environment:** WSL2 (Ubuntu 24.04.3 LTS / Debian).
 * **Dual-Boot:** Bazzite (Fedora-based) managed via GRUB.
 * **Network Throughput:** Vivo Fiber (700 Mb/s Symmetric Download/Upload).

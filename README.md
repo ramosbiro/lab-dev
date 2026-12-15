@@ -13,7 +13,7 @@ This laboratory is the realization of an **Infrastructure as Code (IaC)** ecosys
 
 Synergy between high-end hardware and software for extreme multitasking:
 
-* **Hardware:** ASUS ROG Flow Z13 (i9-13900H | 2TB NVMe)
+* **Hardware:** ASUS ROG Flow Z13 (i9-12900H | 2TB NVMe)
 * **Environment:** Multi-monitor array (6 screens) for high-density monitoring
 * **Operating Systems:** Linux Specialist (Bazzite, NixOS, Arch, RHEL, Debian)
 * **Core Focus:** Senior Full Stack Development & Infrastructure Engineering

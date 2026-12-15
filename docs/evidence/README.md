@@ -4,7 +4,7 @@ This gallery provides visual confirmation of the laboratory's operational status
 
 ---
 
-## 🚀 System Performance (i9-13900H + WSL2)
+## 🚀 System Performance (i9-12900H + WSL2)
 
 * **Kernel & Host Audit**: Visualizing the Ubuntu 24.04.3 LTS environment running on the latest Microsoft WSL2 kernel.
 * **Resource Management**: Evidence of the 14-core architecture handling intensive development workloads.

@@ -17,7 +17,7 @@ Below are the direct links to the raw dependency files generated from the lab en
 
 ## 🛠️ Maintenance Commands
 
-To refresh these lists and maintain storage efficiency on the **i9-13900H** architecture, use the following audit commands:
+To refresh these lists and maintain storage efficiency on the **i9-12900H** architecture, use the following audit commands:
 
 ### 1. Generate APT Inventory
 ```bash

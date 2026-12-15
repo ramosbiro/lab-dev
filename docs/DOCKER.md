@@ -32,7 +32,7 @@ As a **Security Specialist**, my container strategy incorporates multiple layers
 
 ## ⚡ Performance Tuning for ROG Flow Z13
 
-Given the **i9-13900H**'s hybrid core architecture, I apply resource constraints to prevent container sprawl from impacting host performance:
+Given the **i9-12900H**'s hybrid core architecture, I apply resource constraints to prevent container sprawl from impacting host performance:
 
 ```yaml
 services:

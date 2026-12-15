@@ -13,7 +13,7 @@ Before initializing the Linux subsystem, ensure the host environment is prepared
    dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
    dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
    ```
-2. Update Drivers: Ensure the i9-13900H firmware and WD SN740 2TB drivers are updated via MyASUS.
+2. Update Drivers: Ensure the i9-12900H firmware and WD SN740 2TB drivers are updated via MyASUS.
 
 3. Biometrics: Configure Windows Hello (IR Camera) for secure MFA access.
 

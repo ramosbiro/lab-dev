@@ -1,6 +1,6 @@
 # ⚙️ Dotfiles & User Configuration
 
-This directory contains the version-controlled configuration files (dotfiles) for my development environment. These settings are engineered to ensure cross-shell consistency, security, and high-performance workflows on the **i9-13900H** workstation.
+This directory contains the version-controlled configuration files (dotfiles) for my development environment. These settings are engineered to ensure cross-shell consistency, security, and high-performance workflows on the **i9-12900H** workstation.
 
 ---
 

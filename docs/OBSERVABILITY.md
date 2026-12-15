@@ -6,7 +6,7 @@ This document describes the monitoring strategy used to manage high-density info
 
 ## 🖥️ Screen Real Estate Allocation
 
-To maintain a cognitive flow without context-switching fatigue, each monitor has a dedicated purpose within the **i9-13900H** architecture:
+To maintain a cognitive flow without context-switching fatigue, each monitor has a dedicated purpose within the **i9-12900H** architecture:
 
 ### 1. Primary Development (3x Lenovo 27")
 * **Central:** Main IDE (VS Code/Cursor) with **VILT Stack** projects.

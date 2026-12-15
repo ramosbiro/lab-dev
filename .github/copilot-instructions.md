@@ -9,7 +9,7 @@ These instructions ensure that AI-generated code and suggestions align with the 
 Copilot must prioritize suggestions compatible with:
 * **Backend:** PHP 8.x (Laravel Framework) utilizing the VILT Stack (Vue, Inertia, Laravel, Tailwind).
 * **Infrastructure:** NixOS (Declarative/Immutable) and Docker (Rootless orchestration).
-* **Environment:** WSL2 (Ubuntu 24.04 LTS) on an **i9-13900H** hybrid architecture.
+* **Environment:** WSL2 (Ubuntu 24.04 LTS) on an **i9-12900H** hybrid architecture.
 * **Standards:** PSR-12, institutional security protocols (PMESP), and Zero-Trust principles.
 
 ---

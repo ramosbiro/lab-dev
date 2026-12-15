@@ -8,7 +8,7 @@ This directory houses the declarative configuration for the **Immutable Infrastr
 
 Following best practices for Nix modularity:
 
-* **[hosts/](./hosts/):** Machine-specific configurations. Includes hardware-level tuning for the **i9-13900H** and the **ROG Flow Z13** display.
+* **[hosts/](./hosts/):** Machine-specific configurations. Includes hardware-level tuning for the **i9-12900H** and the **ROG Flow Z13** display.
 * **[modules/](./modules/):** Reusable blocks of configuration (e.g., Docker setup, Networking stacks, Security hardening).
 * **[profiles/](./profiles/):** High-level personas for the system (e.g., `workstation`, `server`, `minimal`).
 

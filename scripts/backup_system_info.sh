@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Immutable Lab - Automated System & Package Audit
-# Engineered for WSL2 / Ubuntu 24.04 on i9-13900H
+# Engineered for WSL2 / Ubuntu 24.04 on i9-12900H
 
 set -euo pipefail
 

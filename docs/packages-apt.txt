@@ -2,7 +2,7 @@
 # 📦 MANUALLY INSTALLED SYSTEM PACKAGES (APT)
 # Infrastructure: Immutable Lab / WSL2 (Ubuntu 24.04 LTS)
 # Updated: 2026-02-23
-# Environment: ASUS ROG Flow Z13 (i9-13900H | 2TB NVMe)
+# Environment: ASUS ROG Flow Z13 (i9-12900H | 2TB NVMe)
 # =============================================================================
 
 # --- Core Shell & Productivity ---
