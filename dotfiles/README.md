@@ -8,7 +8,7 @@ This directory contains the version-controlled configuration files (dotfiles) fo
 
 The configuration is modularized to allow selective deployment and easier auditing:
 
-* **[git/](./git/):** Advanced Git orchestration, including global aliases and **GPG signing** configurations for **PMESP** standards.
+* **[git/](./git/):** Advanced Git orchestration, including global aliases and **GPG signing** configurations for verified, auditable commits.
 * **[shell/](./shell/):** Zsh environment powered by **Oh My Zsh**, optimized for high-density terminal usage across 6 monitors.
 * **[editor/](./editor/):** (Pending) Configuration for VS Code/Cursor tailored for the **VILT Stack**.
 * **[tools/](./tools/):** Specialized configs for CLI utilities like `fzf`, `bat`, and `tmux`.

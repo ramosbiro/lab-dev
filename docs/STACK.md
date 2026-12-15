@@ -22,7 +22,7 @@ A polyglot environment supporting mission-critical development and automation, d
 
 | Language | Version | Ecosystem Focus |
 | :--- | :--- | :--- |
-| **PHP** | 8.x (Laravel) | VILT Stack & Institutional Systems (PMESP) |
+| **PHP** | 8.x (Laravel) | VILT Stack & mission-critical systems |
 | **Node.js** | v18.19.1 | Frontend Hydration & Build Tools |
 | **Python** | 3.12.3 | Automation, Scripting & AI |
 | **Go** | 1.22.2 | Cloud Native & System Tooling |

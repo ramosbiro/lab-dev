@@ -54,7 +54,7 @@ nix-collect-garbage -d
 
 🛡️ Security & Institutional Compliance
 
-* All system configurations are audited against PMESP security standards, ensuring that kernel hardening and network policies are enforced at the OS level.
+* All system configurations are audited against public-sector security best practices, ensuring that kernel hardening and network policies are enforced at the OS level.
 
 
 

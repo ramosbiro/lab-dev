@@ -31,4 +31,4 @@ done
 
 # 4. Finalizing
 echo "✨ Bootstrap Complete."
-echo "👉 Follow docs/SETUP-RAPIDO.md for institutional hardening (PMESP)."
+echo "👉 Follow docs/SETUP-RAPIDO.md for system hardening."

@@ -21,7 +21,7 @@ Where the code actually runs, optimized for the **i9-12900H** hybrid architectur
 ### 3. Output Layer (Mission Objectives)
 The final results of the infrastructure's operation.
 * **Productivity:** High-density coding across the **6-monitor array**.
-* **Hardening:** Security measures derived from **PMESP** mission-critical standards.
+* **Hardening:** Security measures shaped by public-sector mission-critical practices.
 * **Reproducibility:** The ability to rebuild the entire lab on a new machine in minutes.
 
 ---
@@ -69,4 +69,4 @@ Storage Encryption: Hardware-backed AES-256 on the 2TB WD PC SN740 NVMe.
 
 Atomic Updates: NixOS generations allow for instant rollbacks if a system update fails.
 
-Institutional Standards: Implementation of security protocols based on PMESP infrastructure requirements.
+Public-Sector Practices: Security protocols inspired by mission-critical infrastructure requirements.

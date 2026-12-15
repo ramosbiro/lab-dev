@@ -33,7 +33,7 @@ The laboratory utilizes a modern kernel tailored for high I/O throughput and con
 ---
 
 ## 🐚 Environment & Shell Hardening
-Aligned with **PMESP** security standards, the shell environment is hardened for defensive and development operations:
+Aligned with public-sector security best practices, the shell environment is hardened for defensive and development operations:
 
 * **Zsh Orchestration:** Powering the terminal with **Oh My Zsh**, focused on real-time observability (Git status, CPU load, and Docker context).
 * **SSH Persistence:** Configured with `ssh-agent` for **Ed25519** key management, ensuring secure, encrypted access to remote infrastructure.

@@ -10,7 +10,7 @@ Copilot must prioritize suggestions compatible with:
 * **Backend:** PHP 8.x (Laravel Framework) utilizing the VILT Stack (Vue, Inertia, Laravel, Tailwind).
 * **Infrastructure:** NixOS (Declarative/Immutable) and Docker (Rootless orchestration).
 * **Environment:** WSL2 (Ubuntu 24.04 LTS) on an **i9-12900H** hybrid architecture.
-* **Standards:** PSR-12, institutional security protocols (PMESP), and Zero-Trust principles.
+* **Standards:** PSR-12, public-sector security best practices, and Zero-Trust principles.
 
 ---
 

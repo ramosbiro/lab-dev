@@ -40,7 +40,7 @@ Navigate through the specialized layers of this laboratory:
 
 ### 🐳 Infrastructure & Security
 * **[Docker Strategy](./docs/DOCKER.md):** Orchestration standards for mission-critical Full Stack apps.
-* **[Hardening & Security](./docs/HARDENING.md):** Defensive measures aligned with **PMESP** standards.
+* **[Hardening & Security](./docs/HARDENING.md):** Defensive measures aligned with public-sector security practices.
 
 ---
 
@@ -53,10 +53,10 @@ Unlike mutable installations, this setup leverages **Nix Flakes** to ensure the 
 Optimization of the **WSL2 + Docker** virtualization layer. Fine-tuning of the network subsystem for low-latency and optimized filesystem access via **VirtioFS**.
 
 ### 3. Defense in Depth
-As a professional focused on **PMESP** standards, defense is integrated into the design via the **Least Privilege Principle** and continuous change auditing.
+Shaped by years of public-sector mission-critical work, defense is integrated into the design via the **Least Privilege Principle** and continuous change auditing.
 
 ---
 
 ## 🛡️ Professional Background
 
-Senior Full Stack Developer and SysAdmin with **20+ years of experience**. Currently managing mission-critical infrastructure at **Polícia Militar do Estado de São Paulo (PMESP)** since 2012.
+Senior Full Stack Developer · Network & Infrastructure Specialist with **20+ years in technology** — 14 of them at the **São Paulo State Military Police (PMESP)** (since 2012), building and running internal mission-critical systems. Full profile: [github.com/ramosbiro](https://github.com/ramosbiro) · [LinkedIn](https://www.linkedin.com/in/ramosbiro).

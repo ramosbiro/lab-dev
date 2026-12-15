@@ -26,7 +26,7 @@ Optimization of the bridge between Windows 11 Pro and the Linux subsystem:
 
 ## 🛡️ 3. Protocols & Management
 
-Implementation of industry-standard protocols for infrastructure management, drawing from **PMESP** standards:
+Implementation of industry-standard protocols for infrastructure management, drawing from public-sector mission-critical practices:
 
 * **Secure Access:** SSH (OpenSSH) using **Ed25519 keys** for all remote server administration.
 * **VPN & Tunneling:** Encrypted tunnels for secure access to mission-critical databases and external cloud environments.
