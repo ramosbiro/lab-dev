@@ -16,7 +16,12 @@ Synergy between high-end hardware and software for extreme multitasking:
 * **Hardware:** ASUS ROG Flow Z13 (i9-12900H | 2TB NVMe)
 * **Environment:** Multi-monitor array (6 screens) for high-density monitoring
 * **Operating Systems:** Linux Specialist (Bazzite, NixOS, Arch, RHEL, Debian)
-* **Core Focus:** Senior Full Stack Development & Infrastructure Engineering
+* **Core Focus:** Senior Full Stack Development, Network & Infrastructure
+
+<div align="center">
+  <img src="docs/evidence/armoury-crate-z13.png" alt="ASUS Armoury Crate showing the ROG Flow Z13, ROG Falchion Ace 75 HE and ROG Spatha X" width="90%" />
+  <br><sub>Live telemetry from ASUS Armoury Crate: ROG Flow Z13 (i9-12900H · RTX 3050 Ti 4GB · 16GB LPDDR5) with ROG Falchion Ace 75 HE and ROG Spatha X.</sub>
+</div>
 
 ---
 

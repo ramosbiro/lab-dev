@@ -4,6 +4,17 @@ This gallery provides visual confirmation of the laboratory's operational status
 
 ---
 
+## 🧠 Hardware Telemetry (ASUS Armoury Crate)
+
+* **Live Hardware Audit**: CPU, GPU, fans, memory and storage reported in real time by ASUS Armoury Crate in Turbo mode.
+* **Peripherals**: ROG Falchion Ace 75 HE (magnetic switches) and ROG Spatha X detected and managed through Aura Sync.
+
+<div align="center">
+  <img src="armoury-crate-z13.png" alt="ASUS Armoury Crate showing the ROG Flow Z13, ROG Falchion Ace 75 HE and ROG Spatha X" width="90%" />
+</div>
+
+---
+
 ## 🚀 System Performance (i9-12900H + WSL2)
 
 * **Kernel & Host Audit**: Visualizing the Ubuntu 24.04.3 LTS environment running on the latest Microsoft WSL2 kernel.

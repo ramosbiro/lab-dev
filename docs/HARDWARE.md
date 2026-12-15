@@ -8,6 +8,11 @@ This document provides the exhaustive technical specifications of the infrastruc
 
 The system is centered around a high-performance hybrid workstation (GZ301ZE) optimized for extreme multitasking and I/O throughput.
 
+<div align="center">
+  <img src="evidence/armoury-crate-z13.png" alt="ASUS Armoury Crate showing the ROG Flow Z13, ROG Falchion Ace 75 HE and ROG Spatha X" width="100%" />
+  <br><sub>Live telemetry from ASUS Armoury Crate: ROG Flow Z13 (i9-12900H · RTX 3050 Ti 4GB · 16GB LPDDR5) with ROG Falchion Ace 75 HE and ROG Spatha X.</sub>
+</div>
+
 ### ⚙️ Core Processing & Graphics
 | Component | Detailed Specification |
 | :--- | :--- |
